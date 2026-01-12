@@ -1,0 +1,19 @@
+                                             /*header*/
+*{
+    margin: 0;
+    padding: 0;
+    height: auto;
+}
+.navbar{
+    display: flex;
+    
+}
+
+.list li ul{
+   float: right;   
+   list-style: none;
+   display: inline;
+   font-size: 10px;
+   padding: 10px;
+}
+
