@@ -1,17 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@400..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 /*header*/
 *{
     margin: 0;
     padding: 0;
     height: auto;
 }
+
 .navbar{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #F2F2F2;
-    height: 120px;
+    background-color: #c7c7c7;
+    height: 100px;
     padding-top: 1px;
     
 }
@@ -21,7 +26,7 @@
 }
 .nav_list {
     display: flex;
-    justify-content: flex-end; /* align right */
+    justify-content: flex-end; 
 }
 
 .nav_list li {
@@ -53,10 +58,250 @@
 
 }
 
+/*Inicio*/
+
+.noticias{
+    margin: 30px;
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    height: 400px;
+    margin-left: 100px;
+    gap: 50px;
+}
+.noticia1 > img{
+    width: 350px;
+    height: 270px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+        margin-bottom: 20px;
 
 
+}
+.noticia2 > img{
+    width: 350px;
+    height: 270px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-bottom: 20px;
+}
+.noticia3 > img{
+    width: 350px;
+    height: 270px;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+        margin-bottom: 20px;
+
+}
+.section_noticias h2{
+    padding-top: 20px ;
+    text-align: center;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #e0e0e0;
+}
+.section_noticias{
+        background-color: #1a1a1a;
+    height: 540px;
+}
 
 
+.noticia1 {
+    border: solid #e0e0e0 2px;
+    background-color: #e0e0e0;
+    padding-right: 1px;
+    border-radius: 15px;
+    height: 430px;
+    
+
+}
+.noticia2 {
+    border: solid #e0e0e0 2px;
+    padding-right: 1px;
+    border-radius: 15px;
+    height: 430px;
+    background-color: #e0e0e0;
+
+}
+.noticia3 {
+    border: solid #e0e0e0 2px;
+    padding-right: 1px;
+    border-radius: 15px;
+    height: 430px;
+    background-color: #e0e0e0;
+
+}
+
+.noticia1 p{
+    margin-bottom: 45px;
+    margin-left: 8px;
+      font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.noticia2 p{
+    margin-bottom:  60px;
+    margin-left: 8px;
+      font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.noticia3 p{
+    margin-bottom: 25px;
+    margin-left: 8px;
+      font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    
+
+}
 
 
+/*Contacto*/
+.contact{
+    background-color: #1a1a1a ;
+    display: flex;
+    justify-content: space-between;
+}
+.parte_izquierda{
+    padding: 50px 50px;
 
+
+    
+}
+.parte_izquierda h1{
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+
+    
+}
+.parte_izquierda p{
+    padding: 15px 0px;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    color: white;
+
+
+}
+
+.parte_izquierda a{
+    margin: 50px 20px;
+    padding: 20px 20px;
+    display: inline-block; /* or 'block' if you want full width */
+    border: solid black 1px;
+    border-radius: 20px;
+    text-decoration: none;
+      font-family: "Merriweather", serif;
+    
+}
+.x{
+    background-color: black;
+    color: white;
+}
+.inst{
+    background-color: #C13584;
+    color: white;
+}
+.face{
+    background-color: #1877F2;
+    color: white;
+}
+
+
+.parte_derecha{
+    border: black solid 2px;
+    height: 540px;
+    width: 400px;
+    margin: 20px 20px;
+    padding: 20px 20px;
+    background-color: gray;
+}
+.parte_derecha p{
+    padding-bottom: 30px;
+
+}
+
+.input_nom {
+    padding-left: 20px;   
+    border-radius: 20px;
+    height: 40px;   
+    width: 160px;
+}
+
+.input_apel {
+    padding-left: 20px;   
+    margin-left: 12px;    
+    height: 40px;
+    width: 160px;
+    border-radius: 20px;
+     
+}
+.input_correo{
+    padding-left: 20px;   
+    border-radius: 20px;
+    height: 40px;   
+    width: 360px;
+    margin-top: 20px;
+}
+.input_num{
+    padding-left: 20px;   
+    border-radius: 20px;
+    height: 40px;   
+    width: 360px;
+    margin-top: 20px;
+}
+.input_mensaje{
+    padding: 10px 10px;   
+    height: 170px;   
+    width: 360px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.btn{
+    border: black 2px solid;
+    margin-left: 70px;
+    padding: 15px 100px;
+    border-radius: 20px;
+    font-family: "Inter", sans-serif;
+    background-color: white;
+}
+.btn:hover{
+    border: black 2px solid;
+    margin-left: 70px;
+    padding: 15px 100px;
+    border-radius: 20px;
+    font-family: "Inter", sans-serif;
+    background-color: black;
+    color: white;
+    transition: color 1s ease; 
+
+}
+
+.ubi{
+    display: flex;
+    padding: 100px 200px;
+    height: 300px;
+    gap: 40px;
+    background-color: #F5F5F5
+;
+}
+.ubi iframe{
+  height: 350px;
+  border-radius: 20px;
+}
+
+.ubi h2{
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+color: black;
+margin-bottom: 30px;
+}
+.ubi p{
+        font-family: "Inter", sans-serif;
+    font-style: normal;
+    margin-bottom: 10px;
+}
