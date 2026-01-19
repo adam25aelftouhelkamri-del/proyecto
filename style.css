@@ -222,7 +222,6 @@
 }
 .parte_derecha p{
     padding-bottom: 30px;
-
 }
 
 .input_nom {
@@ -304,4 +303,133 @@ margin-bottom: 30px;
         font-family: "Inter", sans-serif;
     font-style: normal;
     margin-bottom: 10px;
+}
+/*GALERIA*/
+
+
+.principal{
+    display: flex;
+    padding: 40px 70px;
+    
+}
+.content{
+    padding-top: 175px;
+}
+.content h1{
+    padding-bottom: 30px;
+        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: black;
+}
+.content p{
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    color: black;
+    margin-left: 10px;
+}
+    
+.principal img{
+    width: 750px;
+    height: auto;
+    border-radius: 20px;
+    border: black 1px solid ;
+}
+
+.fototeca h2{
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: black;
+    padding: 20px 600px;
+}
+.linea_1{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    
+}
+.linea_2{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    
+}
+.linea_3{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    
+}
+.linea_1 img{
+    width: 400px;
+}
+.linea_2 img{
+    width: 400px;
+}
+.linea_3 img{
+    width: 400px;
+}
+.foto1{
+    border: black 1px solid;
+        width: 400px;
+            border-radius: 20px;
+
+
+}
+.foto2{
+    border: black 1px solid;
+        width: 400px;
+        
+    border-radius: 20px;
+}
+
+.foto3{
+    border: black 1px solid;
+        width: 400px;
+        height: 420px;
+            border-radius: 20px;
+
+}
+.foto1 img{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.foto2 img{
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.foto3 img{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.foto1 p{
+    padding: 20px 20px;
+
+}.foto2 p{
+    padding: 20px 20px;
+
+
+}.foto3 p{
+    padding: 20px 20px;
+
+}
+.linea_2 .foto3{
+    height: 450px;
+
+}
+.linea_2 .foto1 img{
+    height: 300px;
+    
+}
+.linea_2 .foto2 img{
+    height: 300px;
+
+}
+.linea_2 .foto3 img{
+    height: 300px;
+
+}
+.linea_3 .foto3 {
+    height: 500px;
+
 }
