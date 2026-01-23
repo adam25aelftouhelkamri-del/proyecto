@@ -310,6 +310,7 @@ margin-bottom: 30px;
 .principal{
     display: flex;
     padding: 40px 70px;
+    background-color: #1a1a1a;
     
 }
 .content{
@@ -319,12 +320,12 @@ margin-bottom: 30px;
     padding-bottom: 30px;
         font-family: "Roboto", sans-serif;
     font-weight: 500;
-    color: black;
+    color: white;
 }
 .content p{
     font-family: "Inter", sans-serif;
     font-style: normal;
-    color: black;
+    color: white;
     margin-left: 10px;
 }
     
@@ -338,26 +339,36 @@ margin-bottom: 30px;
 .fototeca h2{
     font-family: "Roboto", sans-serif;
     font-weight: 500;
-    color: black;
+    color: white;
     padding: 20px 600px;
+}
+.fototeca{
+    background-color: #1a1a1a;
 }
 .linea_1{
     display: flex;
     justify-content: space-between;
     padding: 20px 20px;
+        color: white;
+      font-family: "PT Sans", sans-serif;
+
     
 }
 .linea_2{
     display: flex;
     justify-content: space-between;
     padding: 20px 20px;
-    
+        color: white;
+      font-family: "PT Sans", sans-serif;
+
 }
 .linea_3{
     display: flex;
     justify-content: space-between;
     padding: 20px 20px;
-    
+    color: white;
+    font-family: "PT Sans", sans-serif;
+
 }
 .linea_1 img{
     width: 400px;
