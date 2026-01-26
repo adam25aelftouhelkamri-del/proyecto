@@ -405,7 +405,25 @@
     height: 500px;
 
 }
+footer {
+        font-family: "Open Sans", sans-serif;   
+        
+        background-color: #c7c7c7;
+        position: static;
 
+        padding: 1rem;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        .partner{
+            margin: 2rem;
+            text-align: right;
+            img{
+                padding-top: 0.5rem;
+            }
+        }
+    }
 /*Medides*/
 
 .wrapper {
@@ -477,23 +495,4 @@
         }
     }
 
-    footer {
-        font-family: "Open Sans", sans-serif;   
-        
-        background-color: #c7c7c7;
-        position: static;
-
-        padding: 1rem;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-
-        .partner{
-            margin: 2rem;
-            text-align: right;
-            img{
-                padding-top: 0.5rem;
-            }
-        }
-    }
 }
