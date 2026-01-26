@@ -422,7 +422,7 @@ footer {
         background-color: #c7c7c7;
         position: static;
 
-        padding: 1rem;
+        padding: 1arem;
         display: flex;
         flex-direction: row;
         justify-content: space-between;
@@ -438,10 +438,12 @@ footer {
 /*Medides*/
 
 .wrapper {
-    
+    background-color: #1a1a1a;
+    color: white;
     display: flex;
     flex-direction: column;
-
+    height: 100%;
+    
     #medides {
         font-family: "Open Sans", sans-serif;
         padding-left: 2rem;
@@ -485,6 +487,8 @@ footer {
 
 #agenda{
     font-family: "Open Sans", sans-serif;
+    background-color: #1a1a1a;
+    color: white;
     section{
         padding: 2rem 1rem 0.2rem;
     }
