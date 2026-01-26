@@ -457,7 +457,7 @@
 #agenda{
     font-family: "Open Sans", sans-serif;
     section{
-        padding: 2rem;
+        padding: 2rem 1rem 0.2rem;
     }
     
     #objetivos{
@@ -469,18 +469,19 @@
     .container-goals{
         display: flex;
         flex-wrap: wrap;
+        margin-bottom: 1rem;
+        gap: 0.5rem;
+        justify-content: center;
+        img{
+            height: 12rem;
+        }
     }
 
     footer {
-        font-family: "Open Sans", sans-serif;
-        flex-grow: 0;
-        flex-shrink: 0;
-        position: fixed;
-        bottom: 0;
-        width: 100%;
-
-        background-color: #c7c7c7;
+        font-family: "Open Sans", sans-serif;   
         
+        background-color: #c7c7c7;
+        position: static;
 
         padding: 1rem;
         display: flex;
