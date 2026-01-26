@@ -282,6 +282,7 @@
 .principal{
     display: flex;
     padding: 40px 70px;
+    background-color: #1a1a1a;
     
 }
 .content{
@@ -291,12 +292,12 @@
     padding-bottom: 30px;
         font-family: "Roboto", sans-serif;
     font-weight: 500;
-    color: black;
+    color: white;
 }
 .content p{
     font-family: "Inter", sans-serif;
     font-style: normal;
-    color: black;
+    color: white;
     margin-left: 10px;
 }
     
@@ -310,26 +311,36 @@
 .fototeca h2{
     font-family: "Roboto", sans-serif;
     font-weight: 500;
-    color: black;
+    color: white;
     padding: 20px 600px;
+}
+.fototeca{
+    background-color: #1a1a1a;
 }
 .linea_1{
     display: flex;
     justify-content: space-between;
     padding: 20px 20px;
+        color: white;
+      font-family: "PT Sans", sans-serif;
+
     
 }
 .linea_2{
     display: flex;
     justify-content: space-between;
     padding: 20px 20px;
-    
+        color: white;
+      font-family: "PT Sans", sans-serif;
+
 }
 .linea_3{
     display: flex;
     justify-content: space-between;
     padding: 20px 20px;
-    
+    color: white;
+    font-family: "PT Sans", sans-serif;
+
 }
 .linea_1 img{
     width: 400px;
@@ -376,7 +387,7 @@
 }
 .foto1 p{
     padding: 20px 20px;
-
+   
 }.foto2 p{
     padding: 20px 20px;
 
@@ -495,4 +506,283 @@ footer {
         }
     }
 
+}
+
+/*CONSEJOS*/
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    height: 25px;
+    padding-top: 1px;
+
+    
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.menu li {
+    padding: 10px;
+    font-size: 15px;
+    list-style: none;
+    display: inline; 
+    font-family: "Lato";
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+}
+
+.consejos h1{
+    padding: 20px 400px;
+        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+
+}
+#asg img{
+    height: 330px;
+    padding-right: 20px;
+    border-radius: 20px;
+}
+#asg {
+    display: flex;
+    padding: 20px 20px;
+}
+#asg h2{
+    padding-bottom: 20px;
+        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+#asg p{
+    padding-bottom: 40px;
+            color: white;
+      font-family: "PT Sans", sans-serif;
+}
+
+.asgcontent{
+    border: solid 1px black;
+    padding: 5px 20px;
+    border-radius: 20px;
+        border: solid 1px black;
+    border-radius: 20px;
+
+}
+
+#diseno{
+    padding: 20px 20px;
+}
+#diseno h2{
+    padding: 20px 450px;
+        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+
+.ec{
+    padding: 20px 20px ;
+        border: solid 1px black;
+    border-radius: 20px;
+    margin-bottom: 15px;
+        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+
+.ed{
+    padding: 20px 20px ;
+            border: solid 1px black;
+    border-radius: 20px;
+        margin-bottom: 15px;
+            font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+
+}
+.rc{
+    padding: 20px 20px ;
+            border: solid 1px black;
+    border-radius: 20px;
+        margin-bottom: 15px;
+            font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+
+}
+.ec p{
+                color: white;
+      font-family: "PT Sans", sans-serif;
+}
+.ed p{
+                color: white;
+      font-family: "PT Sans", sans-serif;
+}
+.rc p{
+                color: white;
+      font-family: "PT Sans", sans-serif;
+}
+.ec h3{
+    padding-bottom: 10px;
+    
+}
+.ed h3{
+    padding-bottom: 10px;
+}
+.rc h3{
+    padding-bottom: 10px;
+}
+
+#certi{
+    padding: 20px 20px;
+}
+#certi h2{
+    padding: 20px 450px;
+                font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+.iso{
+    display: flex;
+    padding: 20px 20px;
+    align-items: center;
+                font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+.emas{
+    display: flex;
+        padding: 20px 20px;
+    align-items: center;
+                font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+    
+
+}
+.fr{
+    display: flex;
+        padding: 20px 20px;
+            align-items: center;
+                        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+
+}
+.iso p {
+                    color: white;
+      font-family: "PT Sans", sans-serif;
+
+}
+.fr p {
+                color: white;
+      font-family: "PT Sans", sans-serif;
+}
+.emas p{
+                    color: white;
+      font-family: "PT Sans", sans-serif;
+}
+.iso img{
+    border-radius: 20px;
+}
+.emas img{
+        border-radius: 20px;
+
+}
+.fr img{
+    width: 530px;
+    height: 220px;
+            border-radius: 20px;
+
+}
+.isocontent{
+    padding: 20px 20px;
+    border: 1px black solid;
+    margin-left: 20px;
+                border-radius: 20px;
+
+}
+.emascontent{
+    padding: 20px 20px;
+        border: 1px black solid;
+    margin-left: 20px;
+                border-radius: 20px;
+
+}
+.frcontent{
+    padding: 20px 20px;
+        border: 1px black solid;
+    margin-left: 20px;
+                border-radius: 20px;
+
+}
+
+#ciudadanos{
+
+    display: flex;
+    justify-content: center;
+
+}
+.ods{
+    padding: 20px 20px;
+}
+.idea{
+    padding: 20px 20px;
+
+}
+.pro{
+    padding: 20px 20px;
+}
+.ods h2{
+    padding-bottom: 45px;
+
+                        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;}
+
+.idea h2{
+    padding-bottom: 20px;
+                        font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;}
+.pro p{
+    padding: 20px 20px;
+    border: solid 1px black;
+    border-radius: 20px;
+                        color: white;
+      font-family: "PT Sans", sans-serif;
+
+}
+.ods p{
+    padding: 20px 20px;
+    border: solid 1px black;
+        border-radius: 20px;
+                            color: white;
+      font-family: "PT Sans", sans-serif;
+
+
+}
+.idea p{
+    padding: 20px 20px;
+    border: solid 1px black;
+    border-radius: 20px;
+                    color: white;
+      font-family: "PT Sans", sans-serif;
+}
+.pro h2{
+    padding-bottom: 45px;
+                            font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+
+.consejos{
+    background-color: #1a1a1a;
 }
